@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>MedVault - Welcome</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        h1 { color: #007bff; }
+        .container { border: 1px solid #ccc; padding: 20px; width: 60%; margin: 0 auto; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to MedVault: Your Personal EHR System</h1>
+        <p th:text="${welcomeMessage}"></p>
+
+        <h2>Milestone 1 Status: Complete!</h2>
+        <p>The core User Management and Authentication API is active.</p>
+        
+        <p>Use a tool like Postman to test the endpoints:</p>
+        <ul>
+            <li>**Registration:** POST to `/api/v1/auth/register`</li>
+            <li>**Login:** POST to `/api/v1/auth/login`</li>
+        </ul>
+    </div>
+</body>
+</html>
